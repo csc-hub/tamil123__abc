@@ -1,4 +1,6 @@
-a=10
-b=15
-c=a+b
-print(c)
+a=int(input("enter a number: "))
+b=int(input("enter a number: "))
+if(a>b):
+    print("A is greater")
+else:
+    print("B is greater")
